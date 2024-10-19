@@ -1,0 +1,4 @@
+/target
+
+# name of the authentification database in code
+database.json
